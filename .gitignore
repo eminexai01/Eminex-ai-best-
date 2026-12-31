@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.data/
+dev-dist/
+.netlify/
+.aistudio/
+*eminex-db.json
+919d98b28c14cb65255d233bb6331d0d44435fa862834b9360fdd1aa58a7c85c/
+*.zip

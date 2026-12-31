@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#070B14"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" stroke="#1E293B" stroke-width="4"/>
+  <!-- E geometric spine and bars -->
+  <path d="M116 144H252V186H162V234H236V276H162V326H252V368H116V144Z" fill="#F8FAFC"/>
+  <!-- X upward trajectory & precision vector -->
+  <path d="M276 368L342 256L282 144H332L368 214L404 144H452L392 256L456 368H406L368 296L330 368H276Z" fill="#3B82F6"/>
+  <!-- Subtle gold precision ascent chevron -->
+  <path d="M352 108L368 88L384 108" stroke="#D4AF37" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

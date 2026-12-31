@@ -1,0 +1,6 @@
+{
+  "name": "Eminex AI",
+  "description": "Your AI Business Partner — AI-powered business operating and intelligence platform for diagnosis, strategy, execution, and measurable growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

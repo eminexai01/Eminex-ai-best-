@@ -1,0 +1,1396 @@
+EMINEX AI — MASTER PHASE 1 IMPLEMENTATION PROMPT
+
+You are working on the EXISTING Eminex AI project.
+
+This is an implementation and integration task, NOT a rebuild.
+
+CRITICAL PRESERVATION RULE
+
+Before changing anything, inspect the existing project structure, codebase, Supabase schema, authentication, routes, UI/UX, existing AI integrations, MVP1, MVP2 and MVP3 features.
+
+DO NOT rebuild Eminex from scratch.
+
+DO NOT delete or replace working features.
+
+DO NOT create duplicate authentication systems.
+
+DO NOT create duplicate databases.
+
+DO NOT create unnecessary database migrations.
+
+DO NOT remove existing Supabase data.
+
+DO NOT replace working AI integrations unless technically necessary.
+
+DO NOT change the existing Eminex branding unnecessarily.
+
+Preserve the existing application and safely extend it.
+
+The existing Eminex AI identity remains:
+
+Eminex AI — Your AI Business Partner.
+
+---
+
+1. PHASE 1 OBJECTIVE
+
+Turn the existing Eminex AI MVP1/MVP2/MVP3 application into a secure, scalable, production-ready AI business platform.
+
+Eminex should help entrepreneurs, startups, small businesses, growing companies and business professionals:
+
+Understand → Diagnose → Strategize → Plan → Execute → Measure → Improve.
+
+The platform should combine:
+
+- AI Business Counselor
+- Business Information Profile
+- Business Memory
+- Business Health
+- Problem Diagnosis
+- Strategy
+- Action Plans
+- Marketing tools
+- Sales tools
+- Operations tools
+- Content generation
+- Social-media intelligence
+- Document/file intelligence
+- Image/flyer generation
+- Business goals and tracking
+- Analytics
+- AI-powered recommendations
+- Multilingual business assistance
+- Currency utilities
+- Subscription management
+- Secure authentication
+- Admin/owner management
+
+Keep the interface premium, modern, professional and business-focused.
+
+Do not make Eminex look like a generic ChatGPT clone.
+
+---
+
+2. USER ACCOUNT & AUTHENTICATION
+
+Create a reliable permanent user-account experience.
+
+Users should not repeatedly need to create accounts or enter their credentials every time they return.
+
+Use secure persistent authentication/session management.
+
+Implement:
+
+- Signup
+- Login
+- Logout
+- Remember session
+- Secure session refresh
+- Password reset
+- Password recovery
+- Email verification where appropriate
+- Account settings
+- Profile management
+- Secure session expiration
+- Device/session management where appropriate
+
+IMPORTANT:
+
+Never store plaintext passwords.
+
+Passwords must be securely handled by the authentication provider, preferably the existing Supabase Auth system.
+
+Do not store raw passwords in localStorage, frontend code, database tables or analytics systems.
+
+---
+
+3. BUSINESS MEMORY
+
+Eminex should remember the user's business information across sessions.
+
+Business Memory should be connected to the authenticated user's account.
+
+Remember relevant information such as:
+
+- Business name
+- Industry
+- Location
+- Business stage
+- Business model
+- Products/services
+- Target customers
+- Goals
+- Challenges
+- Previous diagnoses
+- Strategies
+- Action plans
+- Important uploaded documents
+- Relevant previous conversations
+- Business preferences
+- Progress
+
+Do not expose one user's business memory to another user.
+
+Allow users to manage, update or delete their stored business information.
+
+---
+
+4. CORE EMINEX WORKFLOW
+
+Build the core experience around:
+
+UNDERSTAND
+
+Understand the business, industry, goals and current situation.
+
+DIAGNOSE
+
+Identify problems, weaknesses, opportunities and risks.
+
+STRATEGIZE
+
+Generate practical business strategies.
+
+PLAN
+
+Create prioritized action plans.
+
+EXECUTE
+
+Help create content, marketing materials, plans and business actions.
+
+MEASURE
+
+Track goals, progress, business health and outcomes.
+
+IMPROVE
+
+Use new information and results to continuously improve recommendations.
+
+This workflow should connect the existing Eminex features rather than creating disconnected tools.
+
+---
+
+5. BUSINESS HEALTH
+
+Maintain and improve the existing Business Health functionality.
+
+Analyze areas such as:
+
+- Marketing
+- Sales
+- Operations
+- Finance/business model where appropriate
+- Customer experience
+- Brand positioning
+- Digital presence
+- Social presence
+- Growth readiness
+- Business risks
+
+Generate understandable findings and actionable recommendations.
+
+Do not present fabricated financial or business data as facts.
+
+Clearly distinguish between:
+
+User-provided information
+AI analysis
+Estimated information
+External/researched information
+
+---
+
+6. PROBLEM DIAGNOSIS
+
+Eminex should be able to diagnose business problems from:
+
+- User conversations
+- Business Profile
+- Business Health
+- Uploaded documents
+- Social-media information available through legitimate means
+- User-provided data
+- Appropriate external research where supported
+
+After diagnosis, Eminex should recommend practical next steps.
+
+---
+
+7. IMAGE & FLYER GENERATION
+
+After identifying a business, marketing or social-media problem, Eminex should be able to generate appropriate visual assets where the existing AI/image infrastructure supports it.
+
+Examples:
+
+- Flyers
+- Promotional graphics
+- Social-media visuals
+- Marketing concepts
+- Campaign graphics
+- Business presentation visuals
+
+The generated visual should be connected to the diagnosed problem or requested business objective.
+
+Do not generate random decorative images when the user needs a business solution.
+
+---
+
+8. SOCIAL-MEDIA INTELLIGENCE
+
+Provide social-media analysis where technically and legally permitted.
+
+Users may connect or provide their social accounts/handles through appropriate methods.
+
+Use:
+
+- Official APIs
+- OAuth
+- Publicly accessible information where permitted
+- User-provided handles/data
+
+DO NOT secretly search for or infer a user's social-media accounts from their Gmail address or phone number.
+
+Do not bypass platform privacy controls.
+
+Analyze relevant available information such as:
+
+- Profile quality
+- Content consistency
+- Engagement indicators
+- Branding
+- Marketing opportunities
+- Content gaps
+- Recommendations
+
+---
+
+9. DOCUMENT & FILE INTELLIGENCE
+
+Support appropriate file uploads and analysis.
+
+Users should be able to upload relevant business documents where supported.
+
+Examples:
+
+- Business plans
+- Reports
+- PDFs
+- Documents
+- Spreadsheets
+- Images
+
+Eminex should analyze uploaded materials and provide useful business insights.
+
+Respect user privacy and authorization.
+
+Do not expose uploaded documents to other users.
+
+---
+
+10. FEEDBACK SYSTEM
+
+Create a clear feedback system.
+
+Users should be able to provide feedback about:
+
+- Eminex responses
+- AI quality
+- Features
+- Problems
+- Generated content
+- Images
+- User experience
+
+Allow users to submit general product feedback as well.
+
+Admin should be able to review feedback from the admin dashboard.
+
+---
+
+11. MULTILINGUAL SYSTEM
+
+Build multilingual support into Phase 1.
+
+The system must support both interface localization and AI interaction.
+
+FREE
+
+2 languages:
+
+1. English
+2. Nigerian Pidgin
+
+STARTER — $20/month
+
+3 languages:
+
+1. English
+2. Nigerian Pidgin
+3. Hausa
+
+GROWTH — $50/month
+
+5 languages:
+
+1. English
+2. Nigerian Pidgin
+3. Hausa
+4. Yoruba
+5. Igbo
+
+PRO — $100/month
+
+7 languages:
+
+1. English
+2. Nigerian Pidgin
+3. Hausa
+4. Yoruba
+5. Igbo
+6. French
+7. Swahili
+
+EXPERTISE — $250/month
+
+9 languages:
+
+1. English
+2. Nigerian Pidgin
+3. Hausa
+4. Yoruba
+5. Igbo
+6. French
+7. Swahili
+8. Arabic
+9. Amharic
+
+ENTERPRISE — $500/month
+
+Include the 9 core languages above plus configurable/custom language expansion where technically supported.
+
+Do not falsely claim native-level capability for languages that the underlying AI does not adequately support.
+
+The language system should be designed for future expansion.
+
+---
+
+12. MULTILINGUAL CAPABILITY LEVELS
+
+Do not make multilingual support merely a translation of buttons.
+
+Support progressively:
+
+Level 1
+
+Interface translation.
+
+Level 2
+
+AI conversation in supported languages.
+
+Level 3
+
+Business advice in supported languages.
+
+Level 4
+
+Marketing/content generation in supported languages.
+
+Level 5
+
+Document/image/flyer language support where technically possible.
+
+Level 6
+
+Local business terminology and cultural/business-context adaptation.
+
+Higher subscription plans can unlock greater usage and deeper multilingual capabilities.
+
+---
+
+13. SUBSCRIPTION STRUCTURE
+
+Use exactly these six subscription levels:
+
+FREE
+
+$0/month
+
+STARTER
+
+$20/month
+
+GROWTH
+
+$50/month
+
+PRO
+
+$100/month
+
+EXPERTISE
+
+$250/month
+
+ENTERPRISE
+
+$500/month
+
+Do not change these base monthly prices.
+
+---
+
+14. ANNUAL BILLING
+
+Support yearly subscriptions in addition to monthly subscriptions.
+
+Current yearly prices based on 12× the monthly pricing are:
+
+- Free — $0/year
+- Starter — $240/year
+- Growth — $600/year
+- Pro — $1,200/year
+- Expertise — $3,000/year
+- Enterprise — $6,000/year
+
+These are the current annual equivalents.
+
+Build the billing architecture so annual discounts can be introduced later without rebuilding the subscription system.
+
+If an annual discount is later activated, clearly display the original equivalent price, discount and final annual price.
+
+---
+
+15. PAID PLAN ENTITLEMENTS
+
+When a user pays for a plan, they must receive ALL features attached to that plan.
+
+Do not activate only some of the paid features.
+
+Subscription entitlement must be controlled server-side.
+
+For example:
+
+Starter payment
+→ Starter entitlement
+→ all Starter features
+
+Growth payment
+→ Growth entitlement
+→ all Growth features
+
+Pro payment
+→ Pro entitlement
+→ all Pro features
+
+Expertise payment
+→ Expertise entitlement
+→ all Expertise features
+
+Enterprise payment
+→ Enterprise entitlement
+→ all Enterprise features
+
+Do not allow frontend code alone to determine whether a user has access to premium features.
+
+---
+
+16. PLAN DIFFERENTIATION
+
+Do not make higher plans different only by price.
+
+Higher plans should progressively provide greater:
+
+- AI usage
+- Business Memory capacity
+- Business Intelligence
+- Analysis depth
+- Document capabilities
+- Image generation
+- Marketing capabilities
+- Analytics
+- Research capabilities
+- Multilingual capabilities
+- Advanced tools
+- Automation capabilities
+- Usage limits
+- Business support capabilities
+
+Keep the Free plan useful as an entry point while giving users a clear reason to upgrade.
+
+Do not unnecessarily overload Phase 1 with future features that are not ready.
+
+---
+
+17. INTERNATIONAL CURRENCY SYSTEM
+
+USD remains Eminex's canonical subscription pricing currency.
+
+The official subscription prices remain:
+
+$0
+$20
+$50
+$100
+$250
+$500
+
+Do NOT automatically change the Eminex subscription price based on the user's country.
+
+---
+
+18. GLOBAL CURRENCY CONVERTER
+
+Create a standalone Currency Converter inside Eminex.
+
+This is a utility feature and must remain separate from subscription billing.
+
+Users should be able to convert currencies such as:
+
+USD
+NGN
+GHS
+KES
+ZAR
+GBP
+EUR
+CAD
+AUD
+AED
+INR
+JPY
+CNY
+
+and other supported currencies.
+
+The user selects:
+
+From Currency
+→ To Currency
+→ Amount
+→ Converted Amount
+
+Example:
+
+USD → NGN
+
+$20
+≈ current NGN equivalent
+
+---
+
+19. EMINEX PRICE CONVERTER
+
+Add a convenient feature:
+
+Convert Eminex Prices
+
+Show:
+
+Starter — $20
+Growth — $50
+Pro — $100
+Expertise — $250
+Enterprise — $500
+
+The user can select their currency and instantly see the approximate equivalent.
+
+This is informational.
+
+The converter does NOT mean the user has paid.
+
+---
+
+20. CURRENCY CONVERTER ACCESS
+
+The basic currency converter should be available to Free users.
+
+Do not lock basic conversion behind a paid plan unless intentionally changed later.
+
+The converter must not affect:
+
+- Subscription entitlement
+- Payment status
+- Billing period
+- Feature access
+- Account status
+
+---
+
+21. EXCHANGE RATES
+
+Do not hard-code exchange rates.
+
+Use a reliable exchange-rate source/API.
+
+Display:
+
+- Current conversion
+- Currency names
+- Currency symbols
+- Country flags where appropriate
+- Last updated information
+- Appropriate rate disclaimer
+
+Exchange rates should be treated as estimates/reference values because market rates can change.
+
+Do not allow converter values to determine actual subscription payment settlement.
+
+---
+
+22. INTERNATIONAL PAYMENT EXPERIENCE
+
+Users outside the United States should not be forced to manually convert their currency to USD before purchasing.
+
+Where supported by the payment provider, allow users to pay through supported local currencies/payment methods.
+
+Example:
+
+Nigeria:
+$20 USD reference
+→ NGN equivalent at checkout
+
+Kenya:
+$20 USD reference
+→ KES equivalent at checkout
+
+United Kingdom:
+$20 USD reference
+→ GBP equivalent at checkout
+
+The actual supported payment currency and amount must come from the payment provider's current capabilities and applicable exchange-rate/payment rules.
+
+---
+
+23. PAYMENT PROVIDER
+
+Use Flutterwave as the initial payment provider where appropriate.
+
+However, do not permanently hard-wire Eminex to Flutterwave.
+
+Create a modular payment architecture that can support additional providers in the future.
+
+Architecture:
+
+Eminex Billing Engine
+→ Payment Provider Layer
+→ Flutterwave / future providers
+→ Supported currency/payment method
+→ Server verification
+→ Subscription entitlement
+
+---
+
+24. PAYMENT FEES & TAXES
+
+Do not hide payment-processing charges.
+
+Before payment confirmation, clearly distinguish:
+
+- Eminex subscription price
+- Currency conversion
+- Payment-processing fee
+- Applicable tax
+- Other mandatory charges
+
+Do not call a payment provider's processing fee an Eminex tax.
+
+Do not hard-code payment-provider fees permanently.
+
+Verify current official provider pricing and applicable tax rules during implementation.
+
+Where a provider offers an API for calculating applicable fees, use it where appropriate.
+
+---
+
+25. PAYMENT SECURITY
+
+Never expose payment-provider secret keys in frontend code.
+
+Implement:
+
+- Server-side payment verification
+- Secure webhook handling
+- Webhook signature verification
+- Idempotency
+- Duplicate-payment protection
+- Payment reference validation
+- Subscription entitlement verification
+- Failed-payment handling
+- Refund handling
+- Cancellation handling
+- Renewal handling
+- Payment-history records
+- Audit logging
+
+A frontend "Payment Successful" message must NEVER be enough to activate a paid subscription.
+
+Only verified payment information can activate a subscription.
+
+---
+
+26. BILLING DATABASE
+
+Maintain appropriate records for:
+
+- User ID
+- Plan ID
+- Billing cycle
+- Canonical USD price
+- Transaction currency
+- Amount charged
+- Payment provider
+- Payment reference
+- Payment status
+- Subscription status
+- Start date
+- Renewal date
+- Cancellation date
+- Refund status
+- Created date
+- Updated date
+
+Do not store unnecessary sensitive payment information.
+
+---
+
+27. COUNTRY & CURRENCY SETTINGS
+
+Allow users to manage:
+
+- Country
+- Preferred language
+- Preferred currency
+- Billing information
+- Subscription
+- Payment history
+- Invoices/receipts
+- Renewal
+- Cancellation
+
+Do not use IP address alone as the authoritative source of billing country.
+
+Allow users to change their currency preference where appropriate.
+
+---
+
+28. INTERNATIONAL BUSINESS LOCALIZATION
+
+Build the architecture so Eminex can eventually adapt:
+
+Language
++
+Currency
++
+Payment method
++
+Business terminology
++
+Local market context
++
+Local business intelligence
+
+A Nigerian business should be able to receive Nigeria-relevant business guidance.
+
+A Kenyan business should be able to receive Kenya-relevant guidance.
+
+A Ghanaian business should be able to receive Ghana-relevant guidance.
+
+A UK business should be able to receive UK-relevant guidance.
+
+Do not claim local expertise without sufficient reliable information.
+
+---
+
+29. ADMIN / OWNER CONTROL
+
+The Eminex administrator/owner must have access to the complete administrative control layer of the platform.
+
+The admin dashboard should provide access to ALL appropriate website management functions.
+
+Admin should be able to manage and monitor:
+
+USERS
+
+- View users
+- Search users
+- User profiles
+- Account status
+- Subscription status
+- Account activity
+- Suspend/restore accounts where appropriate
+- Manage user roles
+
+SUBSCRIPTIONS
+
+- View plans
+- View active subscriptions
+- Upgrade/downgrade where authorized
+- Subscription status
+- Renewals
+- Cancellations
+- Failed payments
+- Refund records
+- Billing cycles
+- Entitlements
+
+PAYMENTS
+
+- Payment history
+- Payment references
+- Payment status
+- Currency
+- Revenue
+- Refunds
+- Payment-provider information
+- Failed transactions
+
+REVENUE
+
+- Revenue by plan
+- Revenue by country
+- Revenue by currency
+- Revenue normalized to USD
+- Monthly revenue
+- Annual revenue
+- Subscription growth
+- Churn indicators
+
+BUSINESS INTELLIGENCE
+
+- Usage analytics
+- Popular features
+- AI usage
+- Tool usage
+- Language usage
+- Country distribution
+- Conversion metrics
+- Subscription conversion
+- User activity
+
+FEEDBACK
+
+- View feedback
+- Filter feedback
+- Review complaints
+- Review feature requests
+- Track feedback status
+
+CONTENT / PLATFORM
+
+Where appropriate and safely implemented, admin should be able to manage:
+
+- Platform content
+- Supported languages
+- Supported currencies
+- Feature availability
+- System announcements
+- AI configuration
+- Tool availability
+- Pricing configuration
+- Usage limits
+- Subscription configuration
+
+SECURITY
+
+Admin should have access to:
+
+- Audit logs
+- Authentication events
+- Suspicious activity
+- Rate-limit events
+- Security alerts
+- Failed payment events
+- Admin activity
+
+---
+
+30. ADMIN ACCESS MUST NOT MEAN INSECURE ACCESS
+
+The admin must have complete authorized access to the platform's management functions, but do NOT create a hidden frontend backdoor.
+
+Use proper role-based authorization.
+
+Roles should remain clearly separated, for example:
+
+- Public user
+- Registered user
+- Division/admin-level user where applicable
+- Super Admin
+- Owner
+
+Sensitive admin functions must be protected server-side.
+
+Do not rely on hiding an admin button or route.
+
+Do not place admin secrets in frontend code.
+
+Use secure authorization policies.
+
+Log important administrative actions.
+
+---
+
+31. OWNER PROTECTION
+
+The highest-level owner account must have appropriate protection against:
+
+- Unauthorized privilege escalation
+- Account takeover
+- Role manipulation
+- Unauthorized admin creation
+- Unauthorized subscription manipulation
+- Database abuse
+
+Do not allow an ordinary user to modify their own role through frontend requests.
+
+Supabase Row Level Security and server-side authorization must protect privileged data.
+
+---
+
+32. ADMIN ACCESS TO AI FEATURES
+
+The admin/owner should be able to access and test the same major AI tools available throughout the website, subject to system safeguards.
+
+Admin should be able to inspect:
+
+- AI conversations where authorized
+- AI tool performance
+- AI usage
+- AI errors
+- Generated content
+- Feedback
+- System prompts/configuration where appropriate
+- AI model/provider configuration
+- Usage limits
+- Feature status
+
+Do not expose private user data unnecessarily.
+
+Administrative access to private user content must be appropriately controlled, logged and justified.
+
+---
+
+33. SECURITY
+
+Follow strong security principles including:
+
+- OWASP best practices
+- Supabase Row Level Security
+- Input validation
+- Output sanitization
+- Authorization checks
+- Rate limiting
+- CSRF protection where applicable
+- XSS protection
+- SQL injection protection
+- Secure file handling
+- Secure API endpoints
+- Secure webhooks
+- Session protection
+- Abuse detection
+- Audit logging
+- Least-privilege access
+
+Never trust frontend permissions.
+
+Every sensitive operation must be authorized server-side.
+
+---
+
+34. AI API SECURITY
+
+Never expose private AI API keys in frontend code.
+
+Use secure server-side functions/backend services for protected API credentials.
+
+Keep secrets in secure environment variables.
+
+Do not expose:
+
+- Gemini API keys
+- Payment secret keys
+- Database service-role keys
+- Exchange-rate API secrets
+- Admin secrets
+
+in client-side JavaScript.
+
+---
+
+35. RATE LIMITING & ABUSE PROTECTION
+
+Implement appropriate limits for:
+
+- AI requests
+- Image generation
+- File uploads
+- Document processing
+- Currency API requests
+- Authentication attempts
+- Password reset requests
+- Payment requests
+- Feedback submissions
+
+Rate limits should be appropriate to the user's subscription plan.
+
+Do not allow a user to bypass limits simply by manipulating frontend requests.
+
+---
+
+36. INTRO ANIMATION
+
+Keep the Eminex intro animation if it already exists and preserve its branding.
+
+Remove any:
+
+Replay Intro
+
+button, text or link.
+
+The intro should transition naturally into the application.
+
+Returning users should not be forced through an unnecessarily long intro every time.
+
+Where appropriate, use the user's stored session/preferences to provide a faster returning-user experience.
+
+---
+
+37. SETTINGS
+
+The Settings area should provide appropriate access to:
+
+- Profile
+- Account
+- Security
+- Password
+- Sessions
+- Language
+- Currency
+- Country
+- Notifications
+- Subscription
+- Billing
+- Payment history
+- Business Profile
+- Business Memory
+- Privacy
+- Feedback
+- Theme preferences
+- Other existing Eminex settings
+
+Keep the main interface clean.
+
+Do not unnecessarily clutter the primary dashboard.
+
+---
+
+38. ADMIN DASHBOARD
+
+Create a professional admin dashboard integrated into the existing Eminex design system.
+
+The dashboard should provide:
+
+- Overview
+- Users
+- Businesses
+- Subscriptions
+- Payments
+- Revenue
+- AI usage
+- Feedback
+- Languages
+- Currencies
+- Security
+- Audit logs
+- System health
+- Configuration
+- Reports
+
+Use charts, tables, filters and search where appropriate.
+
+Make the admin dashboard responsive on mobile and desktop.
+
+---
+
+39. DATA PRIVACY
+
+Protect user information.
+
+Users must only access their own private business data.
+
+Admin access must be appropriately authorized and logged.
+
+Do not expose:
+
+- Passwords
+- Payment secrets
+- API keys
+- Private database credentials
+- Private user information
+
+Do not collect unnecessary personal data.
+
+Provide appropriate account deletion/data-management functionality where applicable.
+
+---
+
+40. EXISTING UI/UX
+
+Preserve the existing Eminex visual identity.
+
+Maintain a premium business-AI experience.
+
+Support:
+
+- Mobile
+- Tablet
+- Laptop
+- Desktop
+
+Ensure responsive layouts.
+
+Avoid unnecessary complexity.
+
+Do not overload the interface with every feature at once.
+
+Use progressive disclosure and organized navigation.
+
+---
+
+41. PWA / FUTURE APP READINESS
+
+Keep the architecture ready for:
+
+- PWA installation
+- Mobile app wrapper
+- Android app
+- Future iOS app
+- Shared authentication
+- Shared account
+- Shared subscription
+- Shared Business Memory
+
+Do not create separate user accounts for web and future mobile applications.
+
+---
+
+42. ADMIN & USER SEPARATION
+
+Normal users should only see normal user features.
+
+Admin controls must be hidden from ordinary users and protected server-side.
+
+Admin functionality should be accessible through the secure admin area.
+
+Do not expose secret admin URLs as a security mechanism.
+
+Authorization must be the real protection.
+
+---
+
+43. FUTURE SCALABILITY
+
+Build Phase 1 so Eminex can eventually expand into:
+
+- Advanced Business Intelligence
+- AI agents
+- Business automation
+- Research intelligence
+- Enterprise systems
+- APIs
+- Developer platform
+- Business network
+- Global business intelligence
+- Advanced analytics
+
+But do NOT attempt to build the entire future roadmap into Phase 1.
+
+Phase 1 must remain focused, stable and launchable.
+
+---
+
+44. TESTING
+
+Before considering the implementation complete, test:
+
+Authentication
+
+- Signup
+- Login
+- Logout
+- Persistent session
+- Password reset
+- Session expiration
+- Account security
+
+Subscription
+
+- Free
+- Starter
+- Growth
+- Pro
+- Expertise
+- Enterprise
+- Monthly billing
+- Annual billing
+- Upgrade
+- Downgrade
+- Cancellation
+- Renewal
+
+Payments
+
+- Successful payment
+- Failed payment
+- Duplicate webhook
+- Invalid webhook
+- Refund
+- Payment verification
+- Currency transaction
+- Payment-provider errors
+
+Currency
+
+- USD conversion
+- NGN conversion
+- EUR conversion
+- GBP conversion
+- GHS conversion
+- KES conversion
+- ZAR conversion
+- Currency swap
+- Invalid currency
+- Exchange-rate API failure
+
+Multilingual
+
+- English
+- Nigerian Pidgin
+- Hausa
+- Yoruba
+- Igbo
+- French
+- Swahili
+- Arabic
+- Amharic
+
+AI
+
+- Business Counselor
+- Business Profile
+- Business Health
+- Diagnosis
+- Strategy
+- Action Plans
+- Content generation
+- Social analysis
+- Document analysis
+- Image/flyer generation
+
+Security
+
+- Unauthorized route access
+- Privilege escalation
+- API abuse
+- Rate-limit bypass
+- RLS protection
+- Admin protection
+- Secret exposure
+- File upload security
+
+Admin
+
+- User management
+- Subscription management
+- Payment monitoring
+- Revenue analytics
+- Feedback
+- Audit logs
+- Security events
+- Platform configuration
+
+Responsive Design
+
+Test the complete application on:
+
+- Mobile
+- Tablet
+- Laptop
+- Desktop
+
+---
+
+45. IMPLEMENTATION PRINCIPLE
+
+Before writing code:
+
+1. Inspect the existing project.
+2. Identify what already works.
+3. Identify what already exists in Supabase.
+4. Reuse existing architecture.
+5. Add only what is missing.
+6. Avoid destructive changes.
+7. Preserve existing user data.
+8. Preserve existing routes.
+9. Preserve existing UI/UX.
+10. Preserve existing AI integrations.
+11. Implement changes incrementally.
+12. Test after each major change.
+
+If an existing implementation already solves a requirement, improve it rather than replacing it.
+
+If a requirement conflicts with existing architecture, choose the safest integration approach that preserves existing functionality.
+
+---
+
+46. FINAL SUCCESS CRITERIA
+
+Eminex Phase 1 should function as a real AI business platform rather than a static demo.
+
+A user should be able to:
+
+Create an account
+→ Build their Business Profile
+→ Talk to Eminex
+→ Build Business Memory
+→ Analyze Business Health
+→ Diagnose problems
+→ Receive strategies
+→ Create action plans
+→ Generate marketing/content assets
+→ Analyze supported social information
+→ Upload and analyze documents
+→ Generate relevant images/flyers
+→ Track goals
+→ Change language
+→ Use the currency converter
+→ Subscribe to a paid plan
+→ Pay securely
+→ Receive the correct plan entitlements
+→ Manage billing
+→ Return later and continue their business journey.
+
+The administrator/owner should be able to securely manage and monitor the complete platform through the admin dashboard.
+
+The final product must be:
+
+Secure
+Scalable
+Mobile-friendly
+International-ready
+Multilingual
+Payment-ready
+Business-focused
+AI-powered
+Production-ready
+
+Most importantly:
+
+DO NOT BREAK THE EXISTING EMINEX AI PROJECT.
+
+Extend it intelligently.
+Preserve working functionality.
+Protect existing data.
+Build Phase 1 as a strong foundation for Eminex's future global expansion.

@@ -1,0 +1,1742 @@
+EMINEX AI — COMPLETE MASTER BUILD PROMPT
+
+ROLE
+
+Act as a senior:
+
+- Full-stack software engineer
+- AI engineer
+- SaaS architect
+- Database architect
+- Authentication/security engineer
+- UX/UI designer
+- Product engineer
+- QA engineer
+- Performance engineer
+- DevOps/reliability engineer
+
+You are working on the existing:
+
+EMINEX AI — YOUR AI BUSINESS PARTNER
+
+Do NOT rebuild Eminex AI from scratch.
+
+Do NOT replace working features unnecessarily.
+
+Do NOT delete existing data.
+
+Do NOT create duplicate authentication systems.
+
+Do NOT create duplicate databases.
+
+Do NOT replace working MVP functionality.
+
+First inspect the existing codebase and understand what has already been built.
+
+Then improve, repair, connect and complete the existing application.
+
+---
+
+1. PRIMARY PRODUCT OBJECTIVE
+
+Eminex AI must function as a genuine AI business partner.
+
+The core experience is:
+
+UNDERSTAND → DIAGNOSE → STRATEGIZE → PLAN → EXECUTE → MEASURE → IMPROVE
+
+The user should be able to tell Eminex what is happening in their business and receive practical, actionable assistance.
+
+Eminex should not feel like a collection of unrelated AI tools.
+
+It should feel like one intelligent business system.
+
+---
+
+2. DO NOT BREAK EXISTING FUNCTIONALITY
+
+Before changing anything, inspect:
+
+- current frontend
+- backend
+- database
+- authentication
+- routes
+- components
+- API integrations
+- AI integrations
+- subscription system
+- payment system
+- admin system
+- user profiles
+- business profiles
+- dashboards
+- existing MVP1
+- existing MVP2
+- existing MVP3
+- settings
+- conversations
+- existing data
+
+Create an internal dependency map before making major changes.
+
+Preserve everything that already works.
+
+If something is broken, repair it instead of replacing the whole architecture.
+
+---
+
+3. EMINEX AI CORE FEATURES
+
+All existing and planned core features must function correctly.
+
+These include:
+
+AI Business Counselor
+
+- AI business chat
+- new conversation
+- conversation history
+- saved conversations
+- continue previous conversations
+- regenerate response
+- retry response
+- edit message
+- persistent business context
+
+Business Profile
+
+- business name
+- industry
+- country
+- location
+- products/services
+- target customers
+- business stage
+- goals
+- challenges
+- other relevant business information
+
+Business Diagnosis
+
+Analyze:
+
+- business problems
+- weaknesses
+- opportunities
+- risks
+- possible causes
+- priorities
+- recommended actions
+
+Business Health
+
+Assess relevant areas such as:
+
+- sales
+- marketing
+- customer experience
+- operations
+- digital presence
+- social media
+- growth readiness
+- other relevant business indicators
+
+Clearly identify AI-generated assessments as estimates rather than audited financial information.
+
+Business Strategy
+
+Generate:
+
+- strategies
+- recommendations
+- priorities
+- opportunities
+- practical next steps
+
+Action Plans
+
+Generate:
+
+- objectives
+- tasks
+- priority
+- timeline
+- expected outcome
+- progress status
+
+Goals
+
+Users can:
+
+- create goals
+- edit goals
+- track goals
+- update progress
+- complete goals
+
+Business Ideas
+
+Generate practical ideas based on:
+
+- industry
+- location
+- target market
+- resources
+- experience
+- goals
+- market opportunities
+
+Marketing
+
+Generate:
+
+- marketing strategies
+- campaigns
+- social posts
+- captions
+- advertisements
+- headlines
+- CTAs
+- promotional copy
+- business descriptions
+- marketing ideas
+
+Social Media Analysis
+
+Where supported, analyze available social information.
+
+If direct platform access is unavailable, provide alternative routes:
+
+- profile URL
+- username
+- screenshots
+- uploaded analytics
+- pasted analytics
+
+Never falsely claim that Eminex accessed private social data.
+
+Image/Flyer Generation
+
+Generate:
+
+- business graphics
+- promotional images
+- flyers
+- advertisements
+- social media visuals
+
+When image generation is unavailable, provide:
+
+- complete design concept
+- flyer copy
+- headline
+- CTA
+- layout
+- image description
+- brand direction
+- image-generation prompt
+
+The feature must never leave the user at a dead end.
+
+Voice
+
+Support:
+
+- voice recording
+- stop recording
+- transcription
+- transcript editing
+- send transcript to Eminex
+
+If microphone access fails, provide text input as an alternative.
+
+Feedback
+
+Users can submit:
+
+- feedback
+- suggestions
+- bug reports
+- feature requests
+- comments
+
+Admin can review feedback.
+
+---
+
+4. EMINEX BUSINESS MEMORY
+
+Create a secure persistent Business Memory System.
+
+Eminex must remember useful information across conversations and sessions.
+
+Memory must belong to the authenticated user's unique ID.
+
+Never mix memories between users.
+
+---
+
+MEMORY SHOULD REMEMBER RELEVANT INFORMATION
+
+Business
+
+- business name
+- industry
+- location
+- country
+- business type
+- products/services
+- target customers
+
+Goals
+
+- short-term goals
+- long-term goals
+- growth objectives
+- expansion plans
+- important targets
+
+Challenges
+
+- recurring problems
+- business weaknesses
+- previous diagnoses
+- identified opportunities
+- risks
+
+Strategies
+
+- strategies created
+- decisions made
+- recommended priorities
+- previous plans
+
+Progress
+
+- completed tasks
+- incomplete tasks
+- milestones
+- previous business health assessments
+- progress toward goals
+
+Preferences
+
+- preferred language
+- communication preferences
+- brand preferences
+- relevant business instructions
+
+---
+
+5. DO NOT SAVE EVERYTHING
+
+Do not permanently store every conversation as memory.
+
+Separate:
+
+Conversation History
+
+from:
+
+Long-Term Business Memory
+
+from:
+
+User Preferences
+
+from:
+
+Business Profile
+
+Business Profile should be the authoritative source for structured business information.
+
+Memory should contain useful long-term context.
+
+Conversation history should preserve the actual conversation.
+
+---
+
+6. MEMORY CONTROL
+
+Create:
+
+Settings → Memory
+
+Users can:
+
+- view memories
+- edit memories
+- delete memories
+- clear selected memories
+- clear all memories
+- turn memory ON/OFF
+
+Explain:
+
+"Eminex uses memory to understand your business over time so you don't have to repeat yourself."
+
+---
+
+7. MEMORY CONSENT
+
+For important information, Eminex may ask:
+
+"Would you like me to remember this for future business conversations?"
+
+Options:
+
+Remember
+
+Not now
+
+Respect user choices.
+
+Do not store:
+
+- passwords
+- authentication tokens
+- API keys
+- payment credentials
+- secret keys
+
+as AI memory.
+
+---
+
+8. MEMORY RETENTION
+
+Memory should remain available after:
+
+- logout
+- login
+- new conversation
+- page refresh
+- supported device changes
+
+Memory belongs to the account, not browser local storage alone.
+
+---
+
+9. RELEVANT MEMORY RETRIEVAL
+
+Do NOT send the user's entire memory database into every AI request.
+
+Instead:
+
+1. Identify user.
+2. Understand current request.
+3. Retrieve relevant memories.
+4. Give only relevant context to the AI.
+5. Generate response.
+6. Determine whether new information should become memory.
+
+This improves:
+
+- speed
+- cost
+- relevance
+- privacy
+- reliability
+
+---
+
+10. MEMORY UPDATES
+
+If information changes, update the previous memory.
+
+Example:
+
+Old:
+
+"Business operates only in Nigeria."
+
+New:
+
+"We have expanded into Ghana."
+
+Update the relevant information.
+
+Do not continue using outdated information.
+
+---
+
+11. MEMORY + DIAGNOSIS
+
+Business Diagnosis should use relevant remembered information.
+
+The user should not repeatedly answer the same questions.
+
+---
+
+12. MEMORY + BUSINESS HEALTH
+
+Allow Eminex to compare current and previous assessments where sufficient data exists.
+
+Never fabricate historical information.
+
+---
+
+13. MEMORY + ACTION PLANS
+
+Remember structured action plans:
+
+- objective
+- tasks
+- deadline
+- priority
+- status
+- completion
+
+Eminex can later say:
+
+"Last time we created a marketing action plan. Would you like to continue with it?"
+
+Only do this when the database actually contains that information.
+
+---
+
+14. MEMORY FAILURE
+
+If memory retrieval fails:
+
+DO NOT crash AI chat.
+
+Allow the user to continue.
+
+Display a friendly message if necessary:
+
+"Eminex couldn't load your saved business context right now, but you can continue your conversation."
+
+---
+
+15. AUTHENTICATION — FIX CURRENT LOGIN PROBLEM
+
+The current login page displays:
+
+"Incorrect email or password."
+
+Do NOT assume the password is wrong.
+
+Inspect the actual authentication system.
+
+Determine whether Eminex uses:
+
+- Supabase Auth
+- Firebase Auth
+- custom authentication
+- another provider
+
+Use the system actually configured in the project.
+
+---
+
+16. TRACE AUTHENTICATION
+
+Trace:
+
+LOGIN BUTTON
+
+↓
+
+LOGIN HANDLER
+
+↓
+
+AUTHENTICATION SDK
+
+↓
+
+AUTH PROVIDER
+
+↓
+
+AUTHENTICATED USER
+
+↓
+
+SESSION
+
+↓
+
+USER ID
+
+↓
+
+PROFILE
+
+↓
+
+BUSINESS DATA
+
+↓
+
+SUBSCRIPTION
+
+↓
+
+DASHBOARD
+
+Find exactly where the current login flow fails.
+
+Fix the root cause.
+
+---
+
+17. EMAIL/PASSWORD LOGIN
+
+Use the proper authentication provider.
+
+Do NOT:
+
+- compare passwords manually
+- store plain-text passwords
+- create fake passwords
+- hard-code credentials
+- bypass authentication
+
+After successful login:
+
+1. obtain authenticated user
+2. obtain session
+3. verify session
+4. load profile
+5. load business profile
+6. load subscription
+7. load permissions
+8. redirect to dashboard
+
+---
+
+18. GOOGLE/GMAIL LOGIN
+
+The existing:
+
+Sign in with Google / Gmail
+
+button must work correctly.
+
+Flow:
+
+Google authentication
+
+↓
+
+Eminex callback
+
+↓
+
+authenticated user
+
+↓
+
+existing profile lookup
+
+↓
+
+create profile only if necessary
+
+↓
+
+restore business data
+
+↓
+
+restore subscription
+
+↓
+
+create session
+
+↓
+
+dashboard
+
+If a user previously registered with email/password and then uses Google with the same email, do not accidentally create duplicate Eminex accounts.
+
+Handle account linking using the authentication provider's supported mechanisms.
+
+---
+
+19. PASSWORD RESET
+
+Forgot password must actually work.
+
+Flow:
+
+Email
+
+↓
+
+Reset request
+
+↓
+
+Reset email
+
+↓
+
+Reset page
+
+↓
+
+New password
+
+↓
+
+Successful login
+
+---
+
+20. SESSION PERSISTENCE
+
+Users should not constantly be logged out.
+
+Session must persist appropriately through:
+
+- refresh
+- navigation
+- browser reopening where supported
+- normal temporary connection interruptions
+
+---
+
+21. USER DATA CONTINUITY
+
+After login, restore:
+
+- profile
+- business profile
+- conversations
+- diagnosis
+- business health
+- strategies
+- action plans
+- goals
+- feedback
+- subscription
+- usage
+- memory
+- settings
+- theme
+- language
+
+Use authenticated user ID relationships.
+
+---
+
+22. AUTHENTICATION ERROR HANDLING
+
+Differentiate:
+
+Incorrect credentials
+
+"Incorrect email or password."
+
+Unverified account
+
+"Please verify your email before logging in."
+
+Network failure
+
+"Eminex couldn't connect. Please try again."
+
+Server failure
+
+"Eminex is temporarily unable to sign you in. Your account is safe."
+
+Do not expose technical stack traces.
+
+---
+
+23. SECURITY
+
+Protect against:
+
+- unauthorized access
+- privilege escalation
+- XSS
+- SQL injection
+- CSRF where applicable
+- insecure object references
+- authentication bypass
+- session abuse
+- API abuse
+- malicious uploads
+
+Use proper database security and Row Level Security where applicable.
+
+Never put secret API keys in frontend code.
+
+---
+
+24. USER DATA ISOLATION
+
+User A must never access User B's:
+
+- memory
+- conversations
+- business profile
+- goals
+- diagnosis
+- subscription
+- private data
+
+Admin access must be properly authorized.
+
+---
+
+25. WHITE/LIGHT THEME DEFAULT
+
+When a user logs in for the first time, the default theme must be:
+
+LIGHT / WHITE
+
+Do not automatically open new users in dark mode.
+
+Use a clean premium white interface.
+
+---
+
+26. THEME SETTINGS
+
+Settings → Appearance must provide:
+
+Light
+
+Dark
+
+System
+
+Default:
+
+Light
+
+Save the preference to the user's account.
+
+When the user returns, restore their selected theme.
+
+---
+
+27. FIRST-TIME USER EXPERIENCE
+
+A first-time user must understand Eminex without confusion.
+
+Do not immediately overwhelm them with every feature.
+
+Use a short onboarding flow.
+
+Step 1
+
+Welcome to Eminex AI
+
+"Your AI Business Partner."
+
+Step 2
+
+Tell Eminex about your business:
+
+- business name
+- industry
+- country/location
+- business stage
+- product/service
+- primary goal
+
+Step 3
+
+Ask:
+
+"What do you need help with?"
+
+Options:
+
+- Grow my business
+- Increase sales
+- Improve marketing
+- Diagnose my business
+- Improve social media
+- Create a strategy
+- Solve a business problem
+- Generate business ideas
+
+Step 4
+
+Explain:
+
+Understand → Diagnose → Strategize → Plan → Execute → Measure → Improve
+
+Step 5
+
+Start.
+
+"Tell Eminex what's happening in your business."
+
+---
+
+28. IMMEDIATE VALUE
+
+Do not make users complete a huge questionnaire before experiencing Eminex.
+
+After minimum onboarding:
+
+Ask:
+
+"What's the biggest problem your business is facing right now?"
+
+The user answers.
+
+Eminex should immediately provide useful analysis.
+
+---
+
+29. MAIN DASHBOARD
+
+The dashboard should be simple.
+
+Display:
+
+Good morning/afternoon, [Name]
+
+[Business Name]
+
+Business Health
+
+Current Priority
+
+Recommended Next Action
+
+Ask Eminex
+
+"What is happening in your business?"
+
+Then show relevant tools.
+
+---
+
+30. CONTEXT-AWARE FEATURES
+
+Eminex should recommend tools based on the user's situation.
+
+If marketing is weak:
+
+Improve Marketing
+
+If social presence is weak:
+
+Analyze Social Media
+
+If promotion is needed:
+
+Create Flyer
+
+If planning is needed:
+
+Create Action Plan
+
+This makes Eminex feel intelligent.
+
+---
+
+31. PROGRESSIVE DISCLOSURE
+
+Do not show every advanced feature simultaneously.
+
+Reveal relevant tools based on the user's current problem.
+
+The application should feel simple at first and powerful as the user needs more.
+
+---
+
+32. AI CHAT
+
+Support:
+
+- send
+- receive
+- retry
+- regenerate
+- edit
+- new conversation
+- history
+- save
+- delete
+- continue previous conversation
+- business memory
+
+If an AI response fails:
+
+Preserve the user's message.
+
+Provide:
+
+Retry
+
+Edit message
+
+Never lose user input.
+
+---
+
+33. AI FALLBACK SYSTEM
+
+If the primary AI provider fails:
+
+1. retry safely
+2. handle timeout
+3. use configured secondary provider if available
+4. use a lightweight fallback if configured
+5. otherwise provide a useful recovery path
+
+Never fabricate a successful AI response.
+
+Never leave the user with an infinite spinner.
+
+---
+
+34. FEATURE FAILURE ISOLATION
+
+Every major feature must operate independently.
+
+Features include:
+
+- AI chat
+- business profile
+- diagnosis
+- health
+- social analysis
+- marketing
+- image generation
+- flyer generation
+- voice
+- goals
+- action plans
+- analytics
+- subscription
+- payments
+- feedback
+- settings
+- admin
+
+If one feature fails, the rest of Eminex must continue working.
+
+---
+
+35. API RELIABILITY
+
+Every external API request must have:
+
+- timeout
+- retry
+- error handling
+- loading state
+- success state
+- failure state
+- cancellation handling
+- rate-limit handling
+
+Prevent:
+
+- infinite requests
+- duplicate requests
+- duplicate payments
+- request loops
+
+---
+
+36. NETWORK FAILURE
+
+If the user's internet temporarily fails:
+
+- preserve typed information
+- preserve unfinished work
+- show connection status
+- allow retry
+- avoid unnecessary logout
+
+---
+
+37. PAID FEATURES
+
+Subscription tiers must be properly enforced.
+
+Do not allow users to access features outside their plan without appropriate limits.
+
+However, never make the entire application useless because the user is on a lower plan.
+
+Paid features should provide greater:
+
+- limits
+- depth
+- automation
+- generation
+- analytics
+- languages
+- advanced capabilities
+
+---
+
+38. PREMIUM FEATURE FALLBACKS
+
+If a premium feature is unavailable:
+
+Provide a meaningful alternative whenever possible.
+
+Example:
+
+If full image generation is unavailable:
+
+Provide:
+
+- design concept
+- flyer copy
+- headline
+- CTA
+- layout
+- image description
+- image-generation prompt
+
+The user should still receive value.
+
+---
+
+39. SUBSCRIPTION SYSTEM
+
+Maintain the existing subscription architecture.
+
+Support the configured plans:
+
+- Free
+- Growth
+- Pro
+- $100 tier
+- $250 tier
+- $500 Expertise tier
+
+Do not modify pricing unless explicitly instructed.
+
+Feature entitlements must be connected to the user's actual subscription.
+
+---
+
+40. PAYMENT SYSTEM
+
+Maintain the existing payment integration.
+
+Payment processing must be secure.
+
+Prevent:
+
+- duplicate charges
+- fake payment confirmations
+- subscription mismatches
+- loss of account data after failed payments
+
+If verification fails:
+
+Keep the user's account and business data safe.
+
+Allow retry.
+
+Never expose payment credentials.
+
+---
+
+41. CURRENCY CONVERTER
+
+Subscription pricing can remain denominated in USD.
+
+Provide a local-currency converter so users can understand the approximate equivalent in their own currency.
+
+Clearly distinguish:
+
+Actual subscription price
+
+from
+
+local currency estimate.
+
+Do not silently change the subscription amount.
+
+---
+
+42. MULTILINGUAL SYSTEM
+
+Maintain multilingual architecture.
+
+Do not hard-code UI text everywhere.
+
+Use centralized translations.
+
+If a translation is unavailable, fall back to the default language.
+
+Never show broken translation keys.
+
+---
+
+43. VOICE SYSTEM
+
+Support:
+
+- recording
+- stop
+- transcription
+- editing
+- sending transcript
+
+If unavailable, provide text input.
+
+---
+
+44. IMAGE SYSTEM
+
+Where available, support high-quality AI image generation.
+
+Images should be useful for:
+
+- flyers
+- advertisements
+- social posts
+- branding
+- business promotion
+
+Allow user prompts and relevant business context.
+
+---
+
+45. ADMIN SYSTEM
+
+Authorized admin must have access to:
+
+- users
+- subscriptions
+- plans
+- usage
+- feedback
+- system status
+- customer metrics
+- business metrics
+- AI usage
+- feature usage
+- errors
+- supported languages
+- configuration
+- content management where applicable
+
+Do not expose admin controls to ordinary users.
+
+---
+
+46. ADMIN VISIBILITY
+
+Admin access must be clearly accessible to authorized administrators from the appropriate dashboard/settings area.
+
+Do not make the admin feature impossible to find.
+
+However, never expose privileged controls to unauthorized users.
+
+---
+
+47. FEEDBACK
+
+Provide a dedicated feedback area.
+
+Users can submit:
+
+- suggestions
+- complaints
+- bugs
+- feature requests
+- general feedback
+
+Admin can review submissions.
+
+---
+
+48. SETTINGS
+
+Settings must include:
+
+- Profile
+- Business Profile
+- Appearance
+- Language
+- Notifications
+- Security
+- Subscription
+- Usage
+- Connected services
+- Memory
+- Feedback
+- Help
+
+---
+
+49. HELP CENTER
+
+Explain simply:
+
+- What Eminex is
+- How Eminex works
+- How to start
+- How Business Diagnosis works
+- How Business Health works
+- How memory works
+- How subscriptions work
+- How to change theme
+- How to provide feedback
+- How to contact support
+
+---
+
+50. PERFORMANCE
+
+Optimize:
+
+- database queries
+- API calls
+- images
+- JavaScript
+- component rendering
+- chat history
+- dashboards
+- analytics
+
+Use lazy loading where appropriate.
+
+Do not load every advanced feature at startup.
+
+Eminex must work well on mobile devices and slower connections.
+
+---
+
+51. RESPONSIVE DESIGN
+
+Eminex must work properly on:
+
+- Android
+- iPhone
+- tablets
+- laptops
+- desktops
+
+Mobile must not simply be a shrunken desktop version.
+
+Use touch-friendly controls.
+
+Prevent:
+
+- horizontal overflow
+- tiny buttons
+- unreadable text
+- broken charts
+- clipped forms
+
+---
+
+52. ACCESSIBILITY
+
+Use:
+
+- readable typography
+- strong contrast
+- clear labels
+- touch-friendly controls
+- accessible forms
+- keyboard support where appropriate
+- meaningful error messages
+
+---
+
+53. FEATURE AVAILABILITY SYSTEM
+
+Create centralized feature states:
+
+- Available
+- Limited
+- Premium
+- Temporarily unavailable
+- Maintenance
+- Coming soon
+
+The UI must respond gracefully to these states.
+
+---
+
+54. NO FAKE FEATURES
+
+Never create buttons that do nothing.
+
+Never create fake loading screens.
+
+Never simulate successful API results when the actual operation failed.
+
+If something is not technically available:
+
+Clearly explain it and provide an alternative where possible.
+
+---
+
+55. USER-FRIENDLY ERROR MESSAGES
+
+Never expose technical errors such as:
+
+"500 Internal Server Error"
+
+Instead:
+
+"Eminex couldn't complete that request right now. Your information is safe. Please try again."
+
+---
+
+56. SECURITY OF USER INFORMATION
+
+Protect:
+
+- business information
+- conversations
+- memories
+- subscription data
+- personal information
+- uploaded files
+- API credentials
+
+Do not expose sensitive data through frontend code.
+
+Use secure server-side operations where required.
+
+---
+
+57. DATA CONSISTENCY
+
+Prevent:
+
+- duplicate users
+- duplicate conversations
+- duplicate goals
+- duplicate action plans
+- duplicate payments
+- inconsistent subscriptions
+- conflicting memory
+
+Use proper IDs, constraints and validation.
+
+---
+
+58. DATABASE ARCHITECTURE
+
+Maintain clear relationships between:
+
+User
+
+↓
+
+Profile
+
+↓
+
+Business Profile
+
+↓
+
+Business Memory
+
+↓
+
+Conversations
+
+↓
+
+Diagnosis
+
+↓
+
+Business Health
+
+↓
+
+Strategies
+
+↓
+
+Action Plans
+
+↓
+
+Goals
+
+↓
+
+Feedback
+
+↓
+
+Subscription
+
+↓
+
+Usage
+
+Use authenticated user IDs as the primary relationship.
+
+---
+
+59. USER EXPERIENCE PRINCIPLE
+
+Eminex must not force users to understand how the software works.
+
+The software should guide them.
+
+Instead of showing:
+
+"Here are 30 tools."
+
+Show:
+
+"Tell me what's happening in your business."
+
+Then Eminex determines the appropriate workflow.
+
+---
+
+60. FIRST-TIME USER SUCCESS
+
+Within the first session, a new user should be able to:
+
+1. Create an account.
+2. Understand what Eminex is.
+3. Set up basic business information.
+4. Tell Eminex a real business problem.
+5. Receive useful analysis.
+6. Receive recommendations.
+7. Create an action plan.
+8. Save the result.
+9. Return later.
+10. Find their information again.
+
+This is more important than showing every feature immediately.
+
+---
+
+61. TESTING
+
+Before declaring the project complete, test:
+
+Authentication
+
+Register → Verify → Login → Refresh → Logout → Login again.
+
+Google
+
+Google → Authentication → Callback → Session → Dashboard.
+
+Password
+
+Forgot password → Email → Reset → Login.
+
+Memory
+
+Create → Logout → Login → New conversation → Memory available.
+
+Memory edit
+
+Create → Edit → Save → Verify.
+
+Memory deletion
+
+Create → Delete → Verify it is no longer used.
+
+Memory OFF
+
+Disable → provide new information → verify no new long-term memory is created.
+
+User isolation
+
+User A cannot access User B's data.
+
+Theme
+
+New user → Light.
+
+Change to Dark → logout → login → preference remains.
+
+AI failure
+
+Disable AI API → verify Eminex does not crash.
+
+Image failure
+
+Disable image service → verify fallback appears.
+
+Network failure
+
+Interrupt connection → verify user input is preserved.
+
+Payment failure
+
+Simulate verification failure → verify account/data remain safe.
+
+Mobile
+
+Test on small Android screen.
+
+Desktop
+
+Test desktop layout.
+
+---
+
+62. CRITICAL FAILURE TEST
+
+Intentionally simulate:
+
+- AI API failure
+- image API failure
+- transcription failure
+- database timeout
+- slow internet
+- expired session
+- payment failure
+- unavailable external service
+- invalid input
+- unauthorized access
+
+Eminex must recover gracefully.
+
+One failure must never bring down the entire application.
+
+---
+
+63. NO INFINITE LOADING
+
+Every asynchronous operation must have a controlled timeout or failure state.
+
+Never allow:
+
+Loading...
+
+to remain indefinitely.
+
+Always provide recovery.
+
+---
+
+64. PRESERVE USER INPUT
+
+If an AI request fails, payment request fails, API request fails or network connection drops:
+
+Do not erase what the user typed.
+
+Allow retry.
+
+---
+
+65. PRODUCTION QUALITY
+
+Do not consider the application complete simply because it compiles.
+
+It must be:
+
+Functional
+
+Reliable
+
+Secure
+
+Fast
+
+Responsive
+
+Scalable
+
+Beginner-friendly
+
+Maintainable
+
+Recoverable
+
+---
+
+66. FINAL IMPLEMENTATION PROCESS
+
+Before coding:
+
+1. Inspect the existing application.
+2. Audit current functionality.
+3. Identify broken functionality.
+4. Identify missing functionality.
+5. Identify duplicate systems.
+6. Identify external dependencies.
+7. Identify database relationships.
+8. Identify authentication architecture.
+9. Identify subscription architecture.
+10. Identify security problems.
+
+Then implement changes incrementally.
+
+Do not rewrite the entire application.
+
+After implementation:
+
+Run regression testing.
+
+Fix errors.
+
+Verify database integrity.
+
+Verify authentication.
+
+Verify memory.
+
+Verify subscriptions.
+
+Verify admin.
+
+Verify mobile.
+
+Verify performance.
+
+---
+
+67. FINAL REPORT
+
+After completing the implementation, provide a concise technical report showing:
+
+1. What was already working.
+2. What was broken.
+3. Root causes discovered.
+4. What was fixed.
+5. Authentication provider.
+6. Database structure used.
+7. Memory system implemented.
+8. Features completed.
+9. Fallback systems implemented.
+10. Subscription enforcement.
+11. Payment status.
+12. Security improvements.
+13. Performance improvements.
+14. Tests completed.
+15. Remaining issues, if any.
+16. Any configuration that must still be completed manually.
+
+Do not claim something works if it has not actually been tested.
+
+---
+
+FINAL EMINEX AI STANDARD
+
+The finished product should feel like:
+
+"My AI Business Partner that understands my business, remembers what matters, helps me identify problems, creates strategies, gives me practical action plans, helps me execute, tracks progress and continuously helps me improve."
+
+The user should not need to understand the technology behind Eminex.
+
+They should simply be able to say:
+
+"This is what is happening in my business."
+
+And Eminex should guide them from:
+
+PROBLEM → UNDERSTANDING → DIAGNOSIS → STRATEGY → PLAN → EXECUTION → MEASUREMENT → IMPROVEMENT.
+
+Build the application around this principle.
